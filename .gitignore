@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and run output
+*.log
+log.txt
+
+# Local data dumps and backtest output
+# (tracked sample data under data/ stays tracked; new dumps stay local)
+fx_backtest_daily.csv
+
+# Model checkpoints (large binaries; keep the tracked release model only)
+*.pth
+!gcn_model.pth
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
