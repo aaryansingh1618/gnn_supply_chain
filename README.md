@@ -44,7 +44,7 @@ gnn_supply_chain/
 ### 1. Installation
 Clone the repo and install the required PyTorch Geometric environment:
 ```bash
-git clone https://github.com/your-username/gnn_supply_chain.git
+git clone https://github.com/aaryansingh1618/gnn_supply_chain.git
 cd gnn_supply_chain
 python -m venv venv
 ### Activate venv
