@@ -34,6 +34,7 @@ def build_correlation_graph(returns_1d_path, threshold=0.5):
     adj_matrix = pd.DataFrame(arr, index=corr_matrix.index, columns=corr_matrix.columns)
 
     # Save the adjacency matrix
+    os.makedirs(PROCESSED_DIR, exist_ok=True)
     adj_matrix.to_csv(os.path.join(PROCESSED_DIR, 'adjacency_matrix.csv'))
     print("Adjacency matrix saved to data/processed/adjacency_matrix.csv")
 
